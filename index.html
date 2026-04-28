@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Program Keahlian SMKN 1 BANJAR</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background-color: #f0f2f5;
+            margin: 0;
+            padding: 40px 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        header h1 {
+            color: #1a73e8;
+            margin: 0;
+            font-size: 2.5rem;
+            text-transform: uppercase;
+        }
+
+        /* Container Grid Jurusan */
+        .grid-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            width: 100%;
+            max-width: 1100px;
+            margin-bottom: 50px;
+        }
+
+        .program-card {
+            background: #ffffff;
+            border-left: 5px solid #1a73e8;
+            border-radius: 8px;
+            padding: 20px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+            transition: 0.3s;
+        }
+
+        .program-card:hover {
+            transform: scale(1.03);
+            background-color: #1a73e8;
+            color: white;
+        }
+
+        .program-card h3 {
+            margin: 0;
+            font-size: 1.1rem;
+        }
+
+        /* Bagian Kontak */
+        .contact-section {
+            background: #2c3e50;
+            color: white;
+            width: 100%;
+            max-width: 1100px;
+            padding: 30px;
+            border-radius: 15px;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+        }
+
+        .contact-item h4 {
+            margin-bottom: 10px;
+            color: #3498db;
+            text-transform: uppercase;
+            font-size: 0.9rem;
+        }
+
+        .contact-item p {
+            margin: 5px 0;
+            font-size: 0.95rem;
+            line-height: 1.5;
+        }
+
+        hr {
+            width: 100%;
+            max-width: 1100px;
+            border: 0;
+            border-top: 1px solid #ccc;
+            margin: 40px 0;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>SMKN 1 BANJAR</h1>
+        <p>Unggul, Kompeten, dan Berkarakter</p>
+    </header>
+
+    <div class="grid-container">
+        <div class="program-card"><h3>Pengembangan Perangkat Lunak dan Gim</h3></div>
+        <div class="program-card"><h3>Akuntansi dan Keuangan Lembaga</h3></div>
+        <div class="program-card"><h3>Desain Komunikasi Visual</h3></div>
+        <div class="program-card"><h3>Pemasaran</h3></div>
+        <div class="program-card"><h3>Broadcasting dan Perfilman</h3></div>
+        <div class="program-card"><h3>Manajemen Perkantoran dan Layanan Bisnis</h3></div>
+        <div class="program-card"><h3>Tata Busana</h3></div>
+    </div>
+
+    <hr>
+
+    <div class="contact-section">
+        <div class="contact-item">
+            <h4>Alamat</h4>
+            <p>Jl. KH. Mustofa No. 1, Lingk. Parunglesang, Kec. Banjar, Kota Banjar, Jawa Barat 46311</p>
+        </div>
+        <div class="contact-item">
+            <h4>Telepon & Email</h4>
+            <p>📞 (0265) 741722</p>
+            <p>📧 info@smkn1banjar.sch.id</p>
+        </div>
+        <div class="contact-item">
+            <h4>Media Sosial</h4>
+            <p>🌐 www.smkn1banjar.sch.id</p>
+            <p>📸 @smkn1banjar</p>
+        </div>
+    </div>
+
+</body>
+</html>
